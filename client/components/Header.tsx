@@ -1,11 +1,13 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
+// import Logo  from "public/Logo_Mono_Gram.png"
+import  Logo  from "../components/assests/Logo_Mono_Gram.png";
 
 
 import { 
   Menu, 
   X, 
-  Leaf, 
+  //Leaf, 
   ChevronDown, 
   Phone, 
   Mail, 
@@ -73,11 +75,12 @@ export default function Header() {
           <div className="flex justify-between items-center h-20">
             {/* Logo */}
             <Link to="/" className="flex items-center space-x-3">
-              <div className="bg-gradient-to-br from-primary to-green-600 p-3 rounded-xl shadow-lg">
-                <Leaf className="h-8 w-8 text-white" />
+              <div className="bg-gradient-to-br from-primary to-green-300 p-3 rounded-xl shadow-lg">
+                {/* <Logo  /> */}
+                  <img src={Logo} alt="Logo" className="h-8 w-8 text-white"  />
               </div>
               <div>
-                <span className="text-2xl font-bold bg-gradient-to-r from-primary to-green-600 bg-clip-text text-transparent">
+                <span className="text-3xl font-bold bg-gradient-to-r from-primary to-green-600 bg-clip-text text-transparent">
                   AgroAurum Global 
                 </span>
                 <div className="flex items-center gap-2">

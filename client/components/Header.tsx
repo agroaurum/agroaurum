@@ -48,7 +48,7 @@ export default function Header() {
             <div className="flex items-center gap-6">
               <div className="flex items-center gap-2">
                 <Phone className="h-4 w-4" />
-                <span>+91 9632462080 , +91 7483691259</span>
+                <span>+91 9632462080 , +91 743648372</span>
               </div>
               <div className="flex items-center gap-2">
                 <Mail className="h-4 w-4" />
